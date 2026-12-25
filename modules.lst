@@ -81,8 +81,8 @@ module m_conn_banner 4.902 https://raw.githubusercontent.com/inspircd/inspircd-c
  author Attila Molnar <attilamolnar@hush.com>
  depends core 4
  description Displays a static text to every connecting user before registration
-module m_conn_matchgecos 4.1035 https://raw.githubusercontent.com/inspircd/inspircd-contrib/066d0fe8caba177c78777455b9b8250742912292/4/m_conn_matchgecos.cpp
- checksum a46042f20a0834ad51eaccbceadbd008ad07fea2dc73a54e07e004b8e7e4c372
+module m_conn_matchgecos 4.1053 https://raw.githubusercontent.com/inspircd/inspircd-contrib/dae14f0c49930b7695b14ac0f97f46fcba890303/4/m_conn_matchgecos.cpp
+ checksum 3ea7bfd2ae002cf1c43d80cf29bd378c99fe0053ee5fa87255b5c2aac085d84e
  author TheUnstoppable <theunstoppable1000@gmail.com>
  depends core 4
  description Allows a connect class to match by real name(s)/gecos.
