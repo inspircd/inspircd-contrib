@@ -48,7 +48,7 @@ public:
                 continue;
             }
 
-            if (InspIRCd::Match(line, user->GetRealName()))
+            if (InspIRCd::Match(user->GetRealName(), line))
             {
                 return MOD_RES_PASSTHRU;
             }
